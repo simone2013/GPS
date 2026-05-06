@@ -1,0 +1,13 @@
+{
+  "name": "gps-project",
+  "version": "1.0.0",
+  "description": "GPS Project",
+  "main": "index.js",
+  "scripts": {
+    "dev:frontend": "cd frontend && node serve.js",
+    "dev:backend": "cd backend && ..\\venv\\Scripts\\uvicorn main:app --reload",
+    "dev": "start cmd /k npm run dev:frontend && start cmd /k npm run dev:backend"
+  },
+  "author": "",
+  "license": "ISC"
+}
